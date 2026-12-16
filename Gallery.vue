@@ -1,7 +1,7 @@
 <script setup>
 import {ref} from 'vue'
 import {Bell,Heart} from 'lucide-vue-next'
-import {GlassCard,GlassTabs,GlassButton,GlassActionButton,GlassBadge,GlassSlideToConfirm,GlassPopover,GlassDialog,GlassInput,GlassSelect,GlassDateReel,GlassSearch,Switch,Checkbox,RangeSlider} from './vendor/vitril.js'
+import {GlassCard,GlassTabs,GlassButton,GlassActionButton,GlassBadge,GlassSlideToConfirm,GlassPopover,GlassDialog,GlassInput,GlassSelect,GlassDateReel,GlassSearch,Switch,Checkbox,RangeSlider} from '@beiyuan324/vitril'
 const props=defineProps(['wall','toast','optics'])
 const groups=[
  {value:'base',label:'基础',items:[

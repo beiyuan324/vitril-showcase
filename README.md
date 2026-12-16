@@ -10,18 +10,24 @@
 
 ## 开发
 
-使用 Node.js 24。仓库包含预编译的浏览器组件模块，运行展示站无需访问组件源码仓库。
+使用 Node.js 24。组件和样式来自 GitHub Packages 私有包 [@beiyuan324/vitril](https://github.com/beiyuan324/vitril/pkgs/npm/vitril)。本地开发需要该包的读取权限，无需克隆组件源码仓库。
 
-```sh
-npm ci
+`.npmrc` 仅将 `@beiyuan324` 指向 GitHub Packages。使用已获 `read:packages` 授权的 GitHub CLI 登录后，在 PowerShell 中运行以下命令。令牌只用于安装依赖。
+
+```powershell
+$env:NODE_AUTH_TOKEN = gh auth token --hostname github.com
+try { npm ci } finally { Remove-Item Env:NODE_AUTH_TOKEN }
 npm run dev
-npm run build
 ```
 
-推送到 `main` 后，GitHub Actions 自动构建并部署到 GitHub Pages。
+在 Bash 中可用 `NODE_AUTH_TOKEN="$(gh auth token --hostname github.com)" npm ci` 安装。运行 `npm run build` 生成静态站点。
+
+## 部署
+
+推送到 `main` 后，GitHub Actions 自动构建并部署到 GitHub Pages。首次部署前，在包设置的 **Manage Actions access** 中为 `beiyuan324/vitril-showcase` 授予 **Read** 权限。工作流仅在安装依赖时使用仓库的 `GITHUB_TOKEN`。
 
 ## 更新组件
 
-维护者在同级目录 `../Vitril` 安装组件仓库锁定的依赖，或用 `VITRIL_ROOT` 指向该工作区。运行 `npm run sync` 更新 `vendor/` 和 `public/NOTICE.txt`，再构建展示站。初始组件版本为 `2358b9c`。
+设置上述安装令牌后，运行 `npm install --save-exact @beiyuan324/vitril@<版本号>`，将占位符替换为目标版本。同步更新 `package.json` 和 `package-lock.json`，并根据包内的 `LICENSE`、`LICENSE-UPSTREAM.txt` 和 `NOTICE.txt` 更新展示站的许可信息。
 
 两张风景背景由 OpenAI ImageGen 生成。组件、图标和字体的许可信息见 [NOTICE](public/NOTICE.txt)。

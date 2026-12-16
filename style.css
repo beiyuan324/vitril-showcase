@@ -1,7 +1,16 @@
-html[data-theme]{scroll-behavior:smooth;scroll-padding:0;color-scheme:dark;--background:#0b131b;--foreground:#f5f9ff;--muted-foreground:#a4b1bf;--veil:rgba(2,14,27,.52);--surface:#152739;--muted:#34475b;--stage:#182b3b}
-html[data-theme=light]{color-scheme:light;--background:#f5f8fb;--foreground:#122235;--muted-foreground:#526476;--veil:rgba(246,249,255,.56);--surface:#fff;--muted:#dae4ed;--stage:#d4e8fa}
+@layer glass-base{
+ *,::before,::after{box-sizing:border-box}
+ :where(h1,h2,h3,p){margin:0}
+ :where(button){margin:0;padding:0;border:0;background:transparent;font:inherit;color:inherit}
+ :where(img,svg){display:block}
+ /* 这两处关闭了组件折射，轻量模式也保留展示台自己的背景模糊。 */
+ #stage .panel[data-glass-host]{-webkit-backdrop-filter:blur(var(--blur)) saturate(155%)!important;backdrop-filter:blur(var(--blur)) saturate(155%)!important}
+ #stage .scenes[role=radiogroup]{-webkit-backdrop-filter:blur(16px)!important;backdrop-filter:blur(16px)!important}
+}
+html[data-theme]{scroll-behavior:smooth;line-height:1.5;--glass-surface:var(--stage);--border:rgba(255,255,255,.075);scroll-padding:0;color-scheme:dark;--background:#0b131b;--foreground:#f5f9ff;--muted-foreground:#a4b1bf;--veil:rgba(2,14,27,.52);--surface:#152739;--muted:#34475b;--stage:#182b3b}
+html[data-theme=light]{color-scheme:light;--border:rgba(0,0,0,.08);--background:#f5f8fb;--foreground:#122235;--muted-foreground:#526476;--veil:rgba(246,249,255,.56);--surface:#fff;--muted:#dae4ed;--stage:#d4e8fa}
 main{overflow-x:clip}
-body{margin:0;font-family:"Geist Variable","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+body{margin:0;background:var(--background);color:var(--foreground);-webkit-font-smoothing:antialiased;font-family:"Geist Variable","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
 button,a{cursor:pointer;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
 button:focus-visible,a:focus-visible{outline:3px solid #55bcff;outline-offset:3px}
@@ -36,7 +45,7 @@ h1{font-size:clamp(96px,16svh,174px);font-weight:550;letter-spacing:-.076em;line
 .intro p{font-size:clamp(16px,2.25svh,23px);letter-spacing:.055em;margin-top:17px;font-weight:450;text-shadow:0 1px 9px #002138a3}
 .instrument{width:min(452px,91%);display:grid;justify-items:center;gap:24px;animation:arrive .72s .09s backwards}
 @keyframes arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-#stage .panel[data-glass-host]{width:100%;padding:26px 30px 23px;border-radius:38px;color:white;background:linear-gradient(135deg,#ffffff29,#ffffff0d 50%,#c2e5ff25),rgba(3,24,49,var(--tint));border:1px solid #ffffff6e;box-shadow:inset 0 1px 1px #fff9,inset 0 -1px 2px #fff4,inset 0 0 28px #fff1,0 20px 55px #02112740,0 3px 8px #00142d1f;backdrop-filter:blur(var(--blur)) saturate(155%)!important;-webkit-backdrop-filter:blur(var(--blur)) saturate(155%)!important}
+#stage .panel[data-glass-host]{width:100%;padding:26px 30px 23px;border-radius:38px;color:white;background:linear-gradient(135deg,#ffffff29,#ffffff0d 50%,#c2e5ff25),rgba(3,24,49,var(--tint));border:1px solid #ffffff6e;box-shadow:inset 0 1px 1px #fff9,inset 0 -1px 2px #fff4,inset 0 0 28px #fff1,0 20px 55px #02112740,0 3px 8px #00142d1f}
 html[data-theme=light] #stage .panel{color:#102840;background:linear-gradient(145deg,#fffc,#f4fcff70),rgba(220,240,255,var(--tint));border-color:#fffd}
 .scene{min-height:198px;display:flex;flex-direction:column;justify-content:space-between;animation:arrive .32s both}
 .now{gap:16px}
@@ -69,7 +78,7 @@ html[data-theme=light] #stage .panel{color:#102840;background:linear-gradient(14
 .mix>span:last-child{width:55px;text-align:right;font-variant-numeric:tabular-nums}
 .reset{font-size:13px;padding:12px 0}
 .reset:hover{text-decoration:underline}
-#stage .scenes[role=radiogroup]{backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;background:#031e3c59;padding:5px;border-radius:99px;box-shadow:inset 0 1px 1px #ffffff26,0 8px 22px #02112426}
+#stage .scenes[role=radiogroup]{background:#031e3c59;padding:5px;border-radius:99px;box-shadow:inset 0 1px 1px #ffffff26,0 8px 22px #02112426}
 .scenes button{color:#fff;min-height:42px}
 .scenes button[aria-checked=true]{color:#132e48}
 .scenes [data-glass-highlight]{background:#f4faffef}

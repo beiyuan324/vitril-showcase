@@ -1,7 +1,7 @@
 <script setup>
 import {ref,computed,watchEffect,watch} from 'vue'
 import {Sun,Moon,Heart,Play,Pause,SkipBack,SkipForward,Repeat1,Volume2,VolumeX,ArrowDown,ArrowUpRight,Music2,SlidersHorizontal,Settings2,ArrowUp,Blend,SunMedium,AudioLines} from 'lucide-vue-next'
-import {GlassCard,GlassTabs,GlassButton,RangeSlider,Switch,GlassToaster,createToaster,setGlassRendering} from './vendor/vitril.js'
+import {GlassCard,GlassTabs,GlassButton,RangeSlider,Switch,GlassToaster,createToaster,setGlassRendering} from '@beiyuan324/vitril'
 import Gallery from './Gallery.vue'
 import {useMusic,tracks,duration} from './music.js'
 const repo='https://github.com/beiyuan324/vitril-showcase'
