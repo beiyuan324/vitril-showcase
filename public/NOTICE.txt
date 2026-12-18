@@ -1,4 +1,5 @@
-Vitril Showcase — @beiyuan324/vitril 0.1.0
+Vitril Showcase — Vitril
+https://github.com/beiyuan324/vitril
 
 MIT License
 
@@ -60,6 +61,13 @@ Third-party sources credited by the upstream implementation:
   https://github.com/iyinchao/liquid-glass-studio/blob/main/LICENSE
 These works are credited under the MIT terms reproduced in LICENSE.
 The slide label also references the look of Text Shimmer (Motion-Primitives).
+
+Counter redistribution review: pending
+The current GlassCounter renders one Intl.NumberFormat string and uses
+a short, interruptible Web Animations translation. It replaces the former
+Transitions.dev adaptation rather than repackaging that implementation.
+The source and distribution review of this replacement is still pending;
+this notice does not authorize publication.
 
 Reka UI 2.12.0 subset, modified for Vitril: DismissableLayer membership lookup.
 https://github.com/unovue/reka-ui/pull/3466

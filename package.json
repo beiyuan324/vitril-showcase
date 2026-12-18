@@ -3,13 +3,15 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "predev": "npm --prefix ../Vitril run build:package",
     "dev": "vite",
+    "prebuild": "npm --prefix ../Vitril run build:package",
     "build": "vite build"
   },
   "dependencies": {
-    "@beiyuan324/vitril": "0.1.0",
     "@fontsource-variable/geist": "^5.3.1",
     "lucide-vue-next": "^0.577.0",
+    "reka-ui": "2.12.0",
     "vue": "^3.5.47"
   },
   "devDependencies": {

@@ -5,7 +5,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  packages: read
   pages: write
   id-token: write
 concurrency:
@@ -20,16 +19,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          path: showcase
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: beiyuan324/vitril
+          ref: b596118da8dd5640da14cc740b1db69a67b2d731
+          path: Vitril
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - run: npm ci --ignore-scripts --no-audit --no-fund --replace-registry-host=registry.npmmirror.com --registry=https://registry.npmjs.org
-        env:
-          NODE_AUTH_TOKEN: ${{ github.token }}
+        working-directory: Vitril
+      - run: npm ci --ignore-scripts --no-audit --no-fund --replace-registry-host=registry.npmmirror.com --registry=https://registry.npmjs.org
+        working-directory: showcase
       - run: npm run build
+        working-directory: showcase
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: showcase/dist
       - id: publish
         uses: actions/deploy-pages@v4
