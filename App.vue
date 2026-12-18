@@ -100,7 +100,7 @@ const clock = time => '0:' + String(Math.floor(time)).padStart(2, '0')
 <template>
   <a href="#gallery" class="skip">跳到组件画廊</a>
   <main>
-    <section id="top" class="hero" :style="{ '--blur': blur + 'px', '--tint': tint / 100 }">
+    <section id="top" class="hero" :class="{ 'custom-wall': wall.src === custom }" :style="{ '--blur': blur + 'px', '--tint': tint / 100 }">
       <img v-for="(item, i) in walls" :key="item.src" class="land" :class="{ visible: wallpaper === i }"
         :src="item.src" :style="{ filter: 'brightness(' + brightness + '%)' }" alt="">
       <header class="frame masthead">
