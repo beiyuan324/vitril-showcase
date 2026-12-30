@@ -17,6 +17,6 @@ const busy = ref(true)
 </template>
 
 <style scoped>
-.loading, .loading > div { display: grid; gap: 12px; }
-.loading > div { min-height: 60px; align-content: center; }
+.loading, .loading > div:first-child { display: grid; gap: 12px; }
+.loading > div:first-child { min-height: 60px; align-content: center; }
 </style>

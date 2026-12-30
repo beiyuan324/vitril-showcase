@@ -33,8 +33,8 @@ watch(optics, enabled => setGlassRendering(enabled ? 'optical' : 'performance'),
 })
 
 const landscapes = [
-  { label: '暮色雪山', src: './alpine.webp' },
-  { label: '苔原晨光', src: './moss.webp' },
+  { label: '暮色雪山', src: import.meta.env.BASE_URL + 'alpine.webp' },
+  { label: '苔原晨光', src: import.meta.env.BASE_URL + 'moss.webp' },
 ]
 const custom = ref('')
 const walls = computed(() => custom.value

@@ -340,7 +340,13 @@ html[data-theme=light] #stage .panel {
 .searchbox { flex: 0 0 240px; min-width: 0 }
 .searchbox > div { width: 100% }
 .samples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 24px }
-.sample { min-width: 0 }
+.sample {
+  min-width: 0;
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+}
 .demoarea {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -495,6 +501,7 @@ footer img { filter: drop-shadow(0 1px 3px #0a569e55) }
   .tabcontent svg { display: none }
   .scenes button { padding-inline: 12px }
   .gallerytools { gap: 5px }
+  .pages ul { column-gap: 2px }
   .pages button { min-width: 31px; padding-inline: 5px }
   footer { gap: 10px }
   footer .brand img { display: none }
