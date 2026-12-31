@@ -12,5 +12,5 @@ const available = ref(true)
 </template>
 
 <style scoped>
-.status { padding: 12px; border: 0; background: transparent; cursor: pointer; }
+.status { display: grid; place-items: center; padding: 12px; border: 0; background: transparent; cursor: pointer; }
 </style>

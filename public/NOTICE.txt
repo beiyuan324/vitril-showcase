@@ -1,4 +1,4 @@
-Vitril Showcase — @beiyuan324/vitril 0.2.6
+Vitril Showcase — @beiyuan324/vitril 0.2.7
 https://github.com/beiyuan324/vitril
 
 MIT License

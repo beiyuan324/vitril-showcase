@@ -18,5 +18,6 @@ const busy = ref(true)
 
 <style scoped>
 .loading, .loading > div:first-child { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
-.loading > div:first-child { min-height: 60px; align-content: center; }
+.loading { width: min(100%, 11rem); }
+.loading > div:first-child { min-height: max(60px, 2.75rem + 12px); align-content: center; }
 </style>

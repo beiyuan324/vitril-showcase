@@ -6,7 +6,7 @@ const zoom = ref(100)
 </script>
 
 <template>
-  <GlassButtonGroup aria-label="缩放比例">
+  <GlassButtonGroup material="clear" aria-label="缩放比例">
     <GlassButtonGroupItem aria-label="缩小" :disabled="zoom <= 50" @click="zoom -= 10">−</GlassButtonGroupItem>
     <GlassButtonGroupSeparator />
     <GlassButtonGroupItem aria-label="恢复原始比例" @click="zoom = 100">{{ zoom }}%</GlassButtonGroupItem>

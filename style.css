@@ -379,7 +379,8 @@ html[data-theme=light] #stage .panel {
   font: 13px/1.5 ui-monospace, monospace;
   overflow-wrap: anywhere;
 }
-.sampletext button { font-size: 13px; min-height: 38px; padding-inline: 13px; gap: 7px }
+.sampletext button { font-size: 13px; height: auto; min-height: 38px; padding-inline: 13px; gap: 7px }
+.sampletext button svg { width: 16px; height: 16px }
 .sample > p { color: var(--muted-foreground); margin-top: 9px; font-size: 14px }
 .pages { margin: 38px auto 0; width: fit-content }
 .pages ul { justify-content: center }

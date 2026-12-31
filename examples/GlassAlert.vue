@@ -6,7 +6,7 @@ const online = ref(false)
 </script>
 
 <template>
-  <GlassAlert :variant="online ? 'success' : 'warning'" announce="polite"
+  <GlassAlert style="width: 100%" :variant="online ? 'success' : 'warning'" announce="polite"
     :title="online ? '已联网' : '离线模式'">
     {{ online ? '可以同步播放记录' : '仅播放本地歌曲' }}
     <template #actions>
