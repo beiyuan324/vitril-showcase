@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassDialog, GlassInput, GlassButton } from 'vitril'
+import { GlassDialog, GlassInput, GlassButton } from '@beiyuan324/vitril'
 
 const title = ref('林间漫步')
 const draft = ref(title.value)

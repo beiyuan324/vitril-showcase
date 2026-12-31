@@ -1,5 +1,5 @@
 <script setup>
-import { GlassAccordion } from 'vitril'
+import { GlassAccordion } from '@beiyuan324/vitril'
 
 const items = [
   { value: 'css', label: '轻量模式', description: '使用 CSS 渲染玻璃，默认开启。' },

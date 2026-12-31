@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassEmpty, GlassButton } from 'vitril'
+import { GlassEmpty, GlassButton } from '@beiyuan324/vitril'
 
 const filled = ref(false)
 </script>

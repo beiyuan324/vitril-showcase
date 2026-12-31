@@ -1,4 +1,4 @@
-Vitril Showcase — Vitril
+Vitril Showcase — @beiyuan324/vitril 0.2.6
 https://github.com/beiyuan324/vitril
 
 MIT License
@@ -47,6 +47,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+Vitril — @beiyuan324/vitril on GitHub Packages
+
 Based on Bilal Abdullah Gürşen, Liquid Glass UI at ce60ac1 (MIT; see LICENSE-UPSTREAM.txt).
 
 Third-party sources credited by the upstream implementation:
@@ -62,14 +64,18 @@ Third-party sources credited by the upstream implementation:
 These works are credited under the MIT terms reproduced in LICENSE.
 The slide label also references the look of Text Shimmer (Motion-Primitives).
 
-Counter redistribution review: pending
+Public npm — Counter redistribution review: pending
 The current GlassCounter renders one Intl.NumberFormat string and uses
 a short, interruptible Web Animations translation. It replaces the former
 Transitions.dev adaptation rather than repackaging that implementation.
-The source and distribution review of this replacement is still pending;
-this notice does not authorize publication.
+This build targets GitHub Packages only. The npmjs.org release review is separate.
 
-Reka UI 2.12.0 subset, modified for Vitril: DismissableLayer membership lookup.
+Vue is external. This package includes a patched subset of Reka UI and
+its runtime dependencies, with notices below. No site fonts are shipped.
+The notices also cover Distortion Waves and compiled Tailwind CSS.
+
+
+Reka UI 2.12.0 subset, modified for Vitril: DismissableLayer membership lookup and viewport scrollbar compensation.
 https://github.com/unovue/reka-ui/pull/3466
 
 @floating-ui/core@1.8.0, @floating-ui/dom@1.8.0, @floating-ui/utils@0.2.12
@@ -163,7 +169,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-ohash@2.0.12
+defu@6.1.7, ohash@2.0.12
 MIT License
 
 Copyright (c) Pooya Parsa <pooya@pi0.io>

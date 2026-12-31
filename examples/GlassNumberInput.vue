@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassNumberInput, GlassFormField } from 'vitril'
+import { GlassNumberInput, GlassFormField } from '@beiyuan324/vitril'
 
 const minutes = ref(30)
 </script>

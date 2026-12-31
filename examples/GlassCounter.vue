@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassCounter, GlassButton } from 'vitril'
+import { GlassCounter, GlassButton } from '@beiyuan324/vitril'
 
 const count = ref(998)
 </script>

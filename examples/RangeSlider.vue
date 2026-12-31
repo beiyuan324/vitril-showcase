@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { RangeSlider } from 'vitril'
+import { RangeSlider } from '@beiyuan324/vitril'
 
 const volume = ref(62)
 </script>

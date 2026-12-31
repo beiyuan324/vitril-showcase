@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassTable, GlassButton } from 'vitril'
+import { GlassTable, GlassButton } from '@beiyuan324/vitril'
 
 const reverse = ref(false)
 const columns = [

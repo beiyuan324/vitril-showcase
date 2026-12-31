@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassReveal } from 'vitril'
+import { GlassReveal } from '@beiyuan324/vitril'
 
 const shown = ref(false)
 </script>

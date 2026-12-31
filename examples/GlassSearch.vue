@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassSearch } from 'vitril'
+import { GlassSearch } from '@beiyuan324/vitril'
 
 const picked = ref('')
 const layers = [

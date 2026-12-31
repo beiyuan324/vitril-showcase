@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { Switch } from 'vitril'
+import { Switch } from '@beiyuan324/vitril'
 
 const enabled = ref(true)
 </script>

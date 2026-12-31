@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassPopover, Switch } from 'vitril'
+import { GlassPopover, Switch } from '@beiyuan324/vitril'
 
 const notification = ref(true)
 </script>

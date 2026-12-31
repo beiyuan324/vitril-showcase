@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassTabs } from 'vitril'
+import { GlassTabs } from '@beiyuan324/vitril'
 
 const period = ref('week')
 const options = [

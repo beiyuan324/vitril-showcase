@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassButtonGroup, GlassButtonGroupItem, GlassButtonGroupSeparator } from 'vitril'
+import { GlassButtonGroup, GlassButtonGroupItem, GlassButtonGroupSeparator } from '@beiyuan324/vitril'
 
 const zoom = ref(100)
 </script>

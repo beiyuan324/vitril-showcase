@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassFileUpload } from 'vitril'
+import { GlassFileUpload } from '@beiyuan324/vitril'
 
 const message = ref('')
 function select({ accepted, rejected }) {

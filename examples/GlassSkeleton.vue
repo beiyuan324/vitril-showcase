@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassSkeleton, Switch } from 'vitril'
+import { GlassSkeleton, Switch } from '@beiyuan324/vitril'
 
 const busy = ref(true)
 </script>

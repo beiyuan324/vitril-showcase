@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassDateReel } from 'vitril'
+import { GlassDateReel } from '@beiyuan324/vitril'
 
 const time = ref('09:30')
 </script>

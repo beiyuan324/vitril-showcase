@@ -8,7 +8,7 @@ import {
 import {
   GlassButton, GlassCard, GlassFileUpload, GlassPopover, GlassTabs,
   RangeSlider, Switch, setGlassRendering,
-} from 'vitril'
+} from '@beiyuan324/vitril'
 import { samples } from './catalog.js'
 import { useMusic, tracks, duration } from './music.js'
 import Gallery from './Gallery.vue'

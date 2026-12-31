@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassPagination } from 'vitril'
+import { GlassPagination } from '@beiyuan324/vitril'
 
 const page = ref(1)
 const chapters = ['序曲', '入夜', '回声']

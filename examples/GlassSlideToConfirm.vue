@@ -1,5 +1,5 @@
 <script setup>
-import { GlassSlideToConfirm } from 'vitril'
+import { GlassSlideToConfirm } from '@beiyuan324/vitril'
 
 const confirm = () => new Promise(resolve => setTimeout(resolve, 900))
 </script>

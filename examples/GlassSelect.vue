@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassSelect } from 'vitril'
+import { GlassSelect } from '@beiyuan324/vitril'
 
 const quality = ref('high')
 const options = [

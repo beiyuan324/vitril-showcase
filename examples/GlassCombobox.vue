@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassCombobox } from 'vitril'
+import { GlassCombobox } from '@beiyuan324/vitril'
 
 const place = ref(null)
 const options = ['上海', '北京', '杭州', '成都', '青岛', '青州', '南京'].map(label => ({ value: label, label }))

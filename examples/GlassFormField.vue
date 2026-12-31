@@ -1,6 +1,6 @@
 <script setup>
 import { computed, ref } from 'vue'
-import { GlassFormField, GlassInput } from 'vitril'
+import { GlassFormField, GlassInput } from '@beiyuan324/vitril'
 
 const alias = ref('')
 const error = computed(() => alias.value && alias.value.trim().length < 2 ? '昵称至少需要两个字' : '')

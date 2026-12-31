@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassConfirmDialog } from 'vitril'
+import { GlassConfirmDialog } from '@beiyuan324/vitril'
 
 const archived = ref(false)
 async function confirm() {

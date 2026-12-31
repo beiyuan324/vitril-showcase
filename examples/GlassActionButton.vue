@@ -1,5 +1,5 @@
 <script setup>
-import { GlassActionButton } from 'vitril'
+import { GlassActionButton } from '@beiyuan324/vitril'
 
 const save = () => new Promise(resolve => setTimeout(resolve, 1200))
 </script>

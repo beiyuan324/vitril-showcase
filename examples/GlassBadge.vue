@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassBadge } from 'vitril'
+import { GlassBadge } from '@beiyuan324/vitril'
 
 const available = ref(true)
 </script>

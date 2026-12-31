@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassTooltip, GlassButton } from 'vitril'
+import { GlassTooltip, GlassButton } from '@beiyuan324/vitril'
 
 const pinned = ref(false)
 </script>

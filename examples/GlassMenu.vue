@@ -1,6 +1,6 @@
 <script setup>
 import { computed, ref } from 'vue'
-import { GlassMenu } from 'vitril'
+import { GlassMenu } from '@beiyuan324/vitril'
 
 const repeat = ref(false)
 const queue = ref('默认列表')

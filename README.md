@@ -12,20 +12,18 @@
 
 ## 本地开发
 
-使用 Node.js 24。体验站和 Vitril 源码仓库放在同一父目录，组件仓库的目录名为 `Vitril`。已有这两个仓库时，跳过克隆步骤。
+使用 Node.js 24 和有 `read:packages` 权限的 GitHub CLI 登录账号。仓库的 `.npmrc` 只将 `@beiyuan324` 作用域指向 GitHub Packages。以下命令在 PowerShell 中运行。
 
-```sh
-gh repo clone beiyuan324/vitril Vitril
+```powershell
 gh repo clone beiyuan324/vitril-showcase vitril-showcase
-cd vitril-showcase
-npm --prefix ../Vitril ci
-npm ci
+Set-Location vitril-showcase
+$env:NODE_AUTH_TOKEN = gh auth token
+npm ci --ignore-scripts
+Remove-Item Env:NODE_AUTH_TOKEN
 npm run dev
 ```
 
-`npm run dev` 和 `npm run build` 启动前都会调用相邻仓库的 `build:package`。Vite 将 `vitril` 和 `vitril/style.css` 指向生成的 `../Vitril/packages/vue/dist/`，并与组件共用 Vue 运行时。修改组件库后重启开发服务即可重新打包。体验站的静态输出位于 `dist/`。
-
-复制示例到其他项目时，使用 [Vitril 本地包](https://github.com/beiyuan324/vitril/tree/main/packages/vue) 并在应用入口引入 `vitril/style.css`。如果采用组件仓库的源码复制方案，将示例的导入路径改为项目中 `components/liquid-glass` 的实际路径，按上游安装指南配置样式和 JSX。
+复制示例到其他项目时，先配置相同的作用域和只读认证，安装 [`@beiyuan324/vitril`](https://github.com/users/beiyuan324/packages/npm/package/vitril)，并在应用入口引入 `@beiyuan324/vitril/style.css`。
 
 ## 添加示例
 
@@ -33,6 +31,6 @@ npm run dev
 
 ## 部署
 
-推送到 `main` 或手动触发 Pages 工作流时，Actions 会分别检出体验站和固定提交的公开 Vitril 仓库，安装两边的依赖并部署 `showcase/dist/`。升级组件时，同步更新 [工作流](.github/workflows/pages.yml) 中组件仓库的 `ref` 和 [许可信息](public/NOTICE.txt)。不需要 GitHub Packages 令牌。
+推送到 `main` 或手动触发 Pages 工作流时，Actions 使用只读包权限和临时令牌安装锁文件指定的版本，构建并部署 `dist/`。升级组件时用 `npm install --save-exact @beiyuan324/vitril@版本号` 更新依赖和锁文件，同步核对 [许可信息](public/NOTICE.txt)。
 
 两张风景背景由 OpenAI ImageGen 生成。组件、图标和字体的许可信息见 [NOTICE](public/NOTICE.txt)。

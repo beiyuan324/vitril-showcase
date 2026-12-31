@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassCard, RangeSlider } from 'vitril'
+import { GlassCard, RangeSlider } from '@beiyuan324/vitril'
 
 const tint = ref(45)
 </script>

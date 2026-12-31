@@ -1,5 +1,5 @@
 <script setup>
-import { GlassToaster, GlassButton, createToaster } from 'vitril'
+import { GlassToaster, GlassButton, createToaster } from '@beiyuan324/vitril'
 
 const notify = createToaster()
 let count = 0

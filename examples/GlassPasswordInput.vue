@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassPasswordInput } from 'vitril'
+import { GlassPasswordInput } from '@beiyuan324/vitril'
 
 const code = ref('')
 </script>

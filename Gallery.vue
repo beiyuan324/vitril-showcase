@@ -1,7 +1,8 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
 import { ArrowUp, Code2, Copy, Moon, Pause, Play, Sun } from 'lucide-vue-next'
-import { GlassButton, GlassDialog, GlassEmpty, GlassPagination, GlassSearch, GlassTabs, Switch } from 'vitril'
+import { GlassButton, GlassDialog, GlassEmpty, GlassPagination, GlassSearch, GlassTabs, Switch } from '@beiyuan324/vitril'
+import { version } from '@beiyuan324/vitril/package.json'
 import { categories, samples } from './catalog.js'
 
 defineProps({
@@ -94,8 +95,8 @@ async function copySource(id) {
               <Code2 :size="16" aria-hidden="true" /><span>源码<span class="visually-hidden">，{{ sample.title }}</span></span>
             </template>
             <template #description>
-              使用 <a class="package-link" href="https://github.com/beiyuan324/vitril/tree/main/packages/vue"
-                target="_blank" rel="noopener">Vitril 本地包</a>，在应用入口引入 <code>vitril/style.css</code>。
+              从 <a class="package-link" href="https://github.com/users/beiyuan324/packages/npm/package/vitril"
+                target="_blank" rel="noopener">GitHub Packages</a> 安装 <code>@beiyuan324/vitril@{{ version }}</code>，在应用入口引入 <code>@beiyuan324/vitril/style.css</code>。
             </template>
             <pre class="source" tabindex="0"><code>{{ sources['./examples/' + sample.id + '.vue'] }}</code></pre>
             <template #footer>

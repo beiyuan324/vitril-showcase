@@ -1,5 +1,5 @@
 <script setup>
-import { GlassCarousel } from 'vitril'
+import { GlassCarousel } from '@beiyuan324/vitril'
 
 const slides = [
   { id: 'lake', title: '湖畔', color: 'linear-gradient(155deg, #70c4e9, #123d66)' },

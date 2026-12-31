@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassInput } from 'vitril'
+import { GlassInput } from '@beiyuan324/vitril'
 
 const name = ref('周末随想')
 </script>

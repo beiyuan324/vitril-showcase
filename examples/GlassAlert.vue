@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GlassAlert, GlassButton } from 'vitril'
+import { GlassAlert, GlassButton } from '@beiyuan324/vitril'
 
 const online = ref(false)
 </script>

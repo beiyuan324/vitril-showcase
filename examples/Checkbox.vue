@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { Checkbox } from 'vitril'
+import { Checkbox } from '@beiyuan324/vitril'
 
 const selected = ref(['原声'])
 </script>
